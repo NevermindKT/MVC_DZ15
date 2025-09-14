@@ -1,0 +1,235 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\NEVERMIND\\source\\repos\\MVC_Identity_Notes\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{F5F4C1DA-6DFB-4F6A-9C12-C8BECA5DC1ED}|MVC_Identity_Notes\\MVC_Identity_Notes.csproj|c:\\users\\nevermind\\source\\repos\\mvc_identity_notes\\mvc_identity_notes\\controllers\\notescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F5F4C1DA-6DFB-4F6A-9C12-C8BECA5DC1ED}|MVC_Identity_Notes\\MVC_Identity_Notes.csproj|solutionrelative:mvc_identity_notes\\controllers\\notescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F5F4C1DA-6DFB-4F6A-9C12-C8BECA5DC1ED}|MVC_Identity_Notes\\MVC_Identity_Notes.csproj|c:\\users\\nevermind\\source\\repos\\mvc_identity_notes\\mvc_identity_notes\\models\\note.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F5F4C1DA-6DFB-4F6A-9C12-C8BECA5DC1ED}|MVC_Identity_Notes\\MVC_Identity_Notes.csproj|solutionrelative:mvc_identity_notes\\models\\note.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F5F4C1DA-6DFB-4F6A-9C12-C8BECA5DC1ED}|MVC_Identity_Notes\\MVC_Identity_Notes.csproj|c:\\users\\nevermind\\source\\repos\\mvc_identity_notes\\mvc_identity_notes\\views\\notes\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F5F4C1DA-6DFB-4F6A-9C12-C8BECA5DC1ED}|MVC_Identity_Notes\\MVC_Identity_Notes.csproj|solutionrelative:mvc_identity_notes\\views\\notes\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F5F4C1DA-6DFB-4F6A-9C12-C8BECA5DC1ED}|MVC_Identity_Notes\\MVC_Identity_Notes.csproj|c:\\users\\nevermind\\source\\repos\\mvc_identity_notes\\mvc_identity_notes\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F5F4C1DA-6DFB-4F6A-9C12-C8BECA5DC1ED}|MVC_Identity_Notes\\MVC_Identity_Notes.csproj|solutionrelative:mvc_identity_notes\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F5F4C1DA-6DFB-4F6A-9C12-C8BECA5DC1ED}|MVC_Identity_Notes\\MVC_Identity_Notes.csproj|c:\\users\\nevermind\\source\\repos\\mvc_identity_notes\\mvc_identity_notes\\repositories\\noterepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F5F4C1DA-6DFB-4F6A-9C12-C8BECA5DC1ED}|MVC_Identity_Notes\\MVC_Identity_Notes.csproj|solutionrelative:mvc_identity_notes\\repositories\\noterepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F5F4C1DA-6DFB-4F6A-9C12-C8BECA5DC1ED}|MVC_Identity_Notes\\MVC_Identity_Notes.csproj|c:\\users\\nevermind\\source\\repos\\mvc_identity_notes\\mvc_identity_notes\\interfaces\\inote.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F5F4C1DA-6DFB-4F6A-9C12-C8BECA5DC1ED}|MVC_Identity_Notes\\MVC_Identity_Notes.csproj|solutionrelative:mvc_identity_notes\\interfaces\\inote.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F5F4C1DA-6DFB-4F6A-9C12-C8BECA5DC1ED}|MVC_Identity_Notes\\MVC_Identity_Notes.csproj|c:\\users\\nevermind\\source\\repos\\mvc_identity_notes\\mvc_identity_notes\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F5F4C1DA-6DFB-4F6A-9C12-C8BECA5DC1ED}|MVC_Identity_Notes\\MVC_Identity_Notes.csproj|solutionrelative:mvc_identity_notes\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F5F4C1DA-6DFB-4F6A-9C12-C8BECA5DC1ED}|MVC_Identity_Notes\\MVC_Identity_Notes.csproj|c:\\users\\nevermind\\source\\repos\\mvc_identity_notes\\mvc_identity_notes\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F5F4C1DA-6DFB-4F6A-9C12-C8BECA5DC1ED}|MVC_Identity_Notes\\MVC_Identity_Notes.csproj|solutionrelative:mvc_identity_notes\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F5F4C1DA-6DFB-4F6A-9C12-C8BECA5DC1ED}|MVC_Identity_Notes\\MVC_Identity_Notes.csproj|c:\\users\\nevermind\\source\\repos\\mvc_identity_notes\\mvc_identity_notes\\views\\notes\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F5F4C1DA-6DFB-4F6A-9C12-C8BECA5DC1ED}|MVC_Identity_Notes\\MVC_Identity_Notes.csproj|solutionrelative:mvc_identity_notes\\views\\notes\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F5F4C1DA-6DFB-4F6A-9C12-C8BECA5DC1ED}|MVC_Identity_Notes\\MVC_Identity_Notes.csproj|c:\\users\\nevermind\\source\\repos\\mvc_identity_notes\\mvc_identity_notes\\views\\notes\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F5F4C1DA-6DFB-4F6A-9C12-C8BECA5DC1ED}|MVC_Identity_Notes\\MVC_Identity_Notes.csproj|solutionrelative:mvc_identity_notes\\views\\notes\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F5F4C1DA-6DFB-4F6A-9C12-C8BECA5DC1ED}|MVC_Identity_Notes\\MVC_Identity_Notes.csproj|c:\\users\\nevermind\\source\\repos\\mvc_identity_notes\\mvc_identity_notes\\views\\notes\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F5F4C1DA-6DFB-4F6A-9C12-C8BECA5DC1ED}|MVC_Identity_Notes\\MVC_Identity_Notes.csproj|solutionrelative:mvc_identity_notes\\views\\notes\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F5F4C1DA-6DFB-4F6A-9C12-C8BECA5DC1ED}|MVC_Identity_Notes\\MVC_Identity_Notes.csproj|c:\\users\\nevermind\\source\\repos\\mvc_identity_notes\\mvc_identity_notes\\views\\notes\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F5F4C1DA-6DFB-4F6A-9C12-C8BECA5DC1ED}|MVC_Identity_Notes\\MVC_Identity_Notes.csproj|solutionrelative:mvc_identity_notes\\views\\notes\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F5F4C1DA-6DFB-4F6A-9C12-C8BECA5DC1ED}|MVC_Identity_Notes\\MVC_Identity_Notes.csproj|c:\\users\\nevermind\\source\\repos\\mvc_identity_notes\\mvc_identity_notes\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F5F4C1DA-6DFB-4F6A-9C12-C8BECA5DC1ED}|MVC_Identity_Notes\\MVC_Identity_Notes.csproj|solutionrelative:mvc_identity_notes\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "INote.cs",
+              "DocumentMoniker": "C:\\Users\\NEVERMIND\\source\\repos\\MVC_Identity_Notes\\MVC_Identity_Notes\\Interfaces\\INote.cs",
+              "RelativeDocumentMoniker": "MVC_Identity_Notes\\Interfaces\\INote.cs",
+              "ToolTip": "C:\\Users\\NEVERMIND\\source\\repos\\MVC_Identity_Notes\\MVC_Identity_Notes\\Interfaces\\INote.cs",
+              "RelativeToolTip": "MVC_Identity_Notes\\Interfaces\\INote.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-14T09:49:26.821Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "NoteRepository.cs",
+              "DocumentMoniker": "C:\\Users\\NEVERMIND\\source\\repos\\MVC_Identity_Notes\\MVC_Identity_Notes\\Repositories\\NoteRepository.cs",
+              "RelativeDocumentMoniker": "MVC_Identity_Notes\\Repositories\\NoteRepository.cs",
+              "ToolTip": "C:\\Users\\NEVERMIND\\source\\repos\\MVC_Identity_Notes\\MVC_Identity_Notes\\Repositories\\NoteRepository.cs",
+              "RelativeToolTip": "MVC_Identity_Notes\\Repositories\\NoteRepository.cs",
+              "ViewState": "AgIAABoAAAAAAAAAAAAwwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-12T12:51:01.219Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "C:\\Users\\NEVERMIND\\source\\repos\\MVC_Identity_Notes\\MVC_Identity_Notes\\Views\\Notes\\Details.cshtml",
+              "RelativeDocumentMoniker": "MVC_Identity_Notes\\Views\\Notes\\Details.cshtml",
+              "ToolTip": "C:\\Users\\NEVERMIND\\source\\repos\\MVC_Identity_Notes\\MVC_Identity_Notes\\Views\\Notes\\Details.cshtml",
+              "RelativeToolTip": "MVC_Identity_Notes\\Views\\Notes\\Details.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB0AAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-12T12:44:52.159Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "C:\\Users\\NEVERMIND\\source\\repos\\MVC_Identity_Notes\\MVC_Identity_Notes\\Views\\Notes\\Delete.cshtml",
+              "RelativeDocumentMoniker": "MVC_Identity_Notes\\Views\\Notes\\Delete.cshtml",
+              "ToolTip": "C:\\Users\\NEVERMIND\\source\\repos\\MVC_Identity_Notes\\MVC_Identity_Notes\\Views\\Notes\\Delete.cshtml",
+              "RelativeToolTip": "MVC_Identity_Notes\\Views\\Notes\\Delete.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-12T12:43:18.827Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "C:\\Users\\NEVERMIND\\source\\repos\\MVC_Identity_Notes\\MVC_Identity_Notes\\Views\\Notes\\Edit.cshtml",
+              "RelativeDocumentMoniker": "MVC_Identity_Notes\\Views\\Notes\\Edit.cshtml",
+              "ToolTip": "C:\\Users\\NEVERMIND\\source\\repos\\MVC_Identity_Notes\\MVC_Identity_Notes\\Views\\Notes\\Edit.cshtml",
+              "RelativeToolTip": "MVC_Identity_Notes\\Views\\Notes\\Edit.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-12T12:43:10.381Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\NEVERMIND\\source\\repos\\MVC_Identity_Notes\\MVC_Identity_Notes\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "MVC_Identity_Notes\\Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\NEVERMIND\\source\\repos\\MVC_Identity_Notes\\MVC_Identity_Notes\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "MVC_Identity_Notes\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-12T12:42:10.014Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "NotesController.cs",
+              "DocumentMoniker": "C:\\Users\\NEVERMIND\\source\\repos\\MVC_Identity_Notes\\MVC_Identity_Notes\\Controllers\\NotesController.cs",
+              "RelativeDocumentMoniker": "MVC_Identity_Notes\\Controllers\\NotesController.cs",
+              "ToolTip": "C:\\Users\\NEVERMIND\\source\\repos\\MVC_Identity_Notes\\MVC_Identity_Notes\\Controllers\\NotesController.cs",
+              "RelativeToolTip": "MVC_Identity_Notes\\Controllers\\NotesController.cs",
+              "ViewState": "AgIAAC4AAAAAAAAAAAAIwCkAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-12T12:38:05.19Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Note.cs",
+              "DocumentMoniker": "C:\\Users\\NEVERMIND\\source\\repos\\MVC_Identity_Notes\\MVC_Identity_Notes\\Models\\Note.cs",
+              "RelativeDocumentMoniker": "MVC_Identity_Notes\\Models\\Note.cs",
+              "ToolTip": "C:\\Users\\NEVERMIND\\source\\repos\\MVC_Identity_Notes\\MVC_Identity_Notes\\Models\\Note.cs",
+              "RelativeToolTip": "MVC_Identity_Notes\\Models\\Note.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-12T12:12:17.795Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\NEVERMIND\\source\\repos\\MVC_Identity_Notes\\MVC_Identity_Notes\\Views\\Notes\\Index.cshtml",
+              "RelativeDocumentMoniker": "MVC_Identity_Notes\\Views\\Notes\\Index.cshtml",
+              "ToolTip": "C:\\Users\\NEVERMIND\\source\\repos\\MVC_Identity_Notes\\MVC_Identity_Notes\\Views\\Notes\\Index.cshtml",
+              "RelativeToolTip": "MVC_Identity_Notes\\Views\\Notes\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-12T12:02:56.781Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\NEVERMIND\\source\\repos\\MVC_Identity_Notes\\MVC_Identity_Notes\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "MVC_Identity_Notes\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\NEVERMIND\\source\\repos\\MVC_Identity_Notes\\MVC_Identity_Notes\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "MVC_Identity_Notes\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAABsAAAAAAAAAAAAAADUAAABnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-12T11:51:45.275Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\NEVERMIND\\source\\repos\\MVC_Identity_Notes\\MVC_Identity_Notes\\Views\\Notes\\Create.cshtml",
+              "RelativeDocumentMoniker": "MVC_Identity_Notes\\Views\\Notes\\Create.cshtml",
+              "ToolTip": "C:\\Users\\NEVERMIND\\source\\repos\\MVC_Identity_Notes\\MVC_Identity_Notes\\Views\\Notes\\Create.cshtml",
+              "RelativeToolTip": "MVC_Identity_Notes\\Views\\Notes\\Create.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAABAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-12T11:51:16.487Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "ApplicationDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\NEVERMIND\\source\\repos\\MVC_Identity_Notes\\MVC_Identity_Notes\\Data\\ApplicationDbContext.cs",
+              "RelativeDocumentMoniker": "MVC_Identity_Notes\\Data\\ApplicationDbContext.cs",
+              "ToolTip": "C:\\Users\\NEVERMIND\\source\\repos\\MVC_Identity_Notes\\MVC_Identity_Notes\\Data\\ApplicationDbContext.cs",
+              "RelativeToolTip": "MVC_Identity_Notes\\Data\\ApplicationDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-12T11:40:03.867Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\NEVERMIND\\source\\repos\\MVC_Identity_Notes\\MVC_Identity_Notes\\Program.cs",
+              "RelativeDocumentMoniker": "MVC_Identity_Notes\\Program.cs",
+              "ToolTip": "C:\\Users\\NEVERMIND\\source\\repos\\MVC_Identity_Notes\\MVC_Identity_Notes\\Program.cs",
+              "RelativeToolTip": "MVC_Identity_Notes\\Program.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAxwCQAAAA4AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-12T11:27:08.625Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
